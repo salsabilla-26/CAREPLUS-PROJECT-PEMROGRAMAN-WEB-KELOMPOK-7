@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Ilustrasi tube salep">
+  <ellipse cx="160" cy="190" rx="90" ry="12" fill="#c6d6e8" opacity=".58"/>
+  <path d="M118 43h83l-12 104h-60z" fill="#fff" stroke="#d5e4f5" stroke-width="3"/>
+  <path d="M123 62h73l-5 39h-73z" fill="#50b9a2"/>
+  <rect x="136" y="111" width="42" height="7" rx="3" fill="#bccfe1"/>
+  <rect x="136" y="125" width="54" height="6" rx="3" fill="#d7e2ee"/>
+  <path d="M129 147h61l-7 23h-47z" fill="#d8e4ef"/>
+  <path d="M138 170h44v11h-44z" rx="4" fill="#8ca7c4"/>
+</svg>

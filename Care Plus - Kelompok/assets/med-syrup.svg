@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Ilustrasi botol sirup obat">
+  <ellipse cx="160" cy="190" rx="84" ry="12" fill="#c6d6e8" opacity=".58"/>
+  <path d="M134 39h52v30h-52z" fill="#3475bd"/>
+  <path d="M126 68h68l16 22v81a15 15 0 01-15 15h-70a15 15 0 01-15-15V90z" fill="#7fc6f2"/>
+  <path d="M111 104h98v55h-98z" fill="#fff"/>
+  <path d="M111 104h98v17h-98z" fill="#2878e9"/>
+  <rect x="127" y="132" width="66" height="6" rx="3" fill="#a9bfd8"/>
+  <rect x="127" y="145" width="48" height="6" rx="3" fill="#d0dce9"/>
+  <path d="M225 116h18l-7 58h-25z" fill="#ffbd56" opacity=".8"/>
+  <circle cx="228" cy="178" r="11" fill="#ffbd56"/>
+</svg>

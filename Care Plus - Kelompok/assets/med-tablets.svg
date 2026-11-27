@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Ilustrasi kemasan tablet">
+  <defs><linearGradient id="box" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e8f2ff"/></linearGradient></defs>
+  <ellipse cx="162" cy="190" rx="104" ry="14" fill="#b9d1ed" opacity=".55"/>
+  <path d="M77 36h132l32 24v111H77z" fill="url(#box)" stroke="#d3e2f5" stroke-width="3"/>
+  <path d="M209 36l32 24h-31z" fill="#d8e7f8"/>
+  <path d="M78 77h162v35H78z" fill="#2878e9"/>
+  <rect x="95" y="126" width="79" height="7" rx="3.5" fill="#b7c8dc"/>
+  <rect x="95" y="140" width="108" height="6" rx="3" fill="#d2dfed"/>
+  <rect x="95" y="153" width="84" height="6" rx="3" fill="#d2dfed"/>
+  <path d="M101 88h28m10 0h38" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(204 139) rotate(-35)"><rect width="48" height="20" rx="10" fill="#64c8f2"/><path d="M24 0v20" stroke="#fff" stroke-width="2"/><path d="M24 0h14a10 10 0 010 20H24z" fill="#fff" opacity=".72"/></g>
+</svg>

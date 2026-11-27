@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-label="Ilustrasi dokter pria">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#dff2ff"/><stop offset="1" stop-color="#a9d8f8"/></linearGradient>
+    <linearGradient id="coat" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e8f4ff"/></linearGradient>
+  </defs>
+  <rect width="320" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="260" cy="72" r="36" fill="#fff" opacity=".42"/>
+  <path d="M56 360c8-81 43-124 104-124s96 43 104 124" fill="#155c9d"/>
+  <path d="M112 250l48 48 48-48 38 25-18 85H94l-18-85z" fill="url(#coat)"/>
+  <path d="M143 270h34l-17 42z" fill="#65b7e9"/>
+  <path d="M135 172h50v83c0 21-50 21-50 0z" fill="#bd7652"/>
+  <ellipse cx="160" cy="135" rx="61" ry="76" fill="#d99670"/>
+  <path d="M99 135c-9-67 17-103 66-103 46 0 71 30 58 86-13-7-25-24-31-39-21 25-54 38-93 37z" fill="#243956"/>
+  <path d="M110 135c-5 24-1 48 11 63m87-63c5 24 1 48-11 63" fill="none" stroke="#a86449" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="139" cy="143" r="4" fill="#263448"/><circle cx="182" cy="143" r="4" fill="#263448"/>
+  <path d="M146 176c9 7 19 7 28 0" fill="none" stroke="#96533f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M110 245l33 27-16 20-34-33m117-14-33 27 16 20 34-33" fill="#fff" stroke="#d7e8f5" stroke-width="4"/>
+  <circle cx="207" cy="286" r="17" fill="#fff" stroke="#c6d9e8" stroke-width="4"/>
+  <path d="M201 286h12m-6-6v12" stroke="#1e6fe8" stroke-width="3" stroke-linecap="round"/>
+</svg>

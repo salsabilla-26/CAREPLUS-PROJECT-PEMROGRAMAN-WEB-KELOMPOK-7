@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">Ilustrasi QR simulasi CARE+</title>
+  <rect width="160" height="160" rx="12" fill="#fff"/>
+  <g fill="#16386e">
+    <path d="M12 12h42v42H12zm8 8v26h26V20zM106 12h42v42h-42zm8 8v26h26V20zM12 106h42v42H12zm8 8v26h26v-26z"/>
+    <path d="M64 12h8v8h-8zm16 0h8v8h-8zm-8 8h8v8h-8zm16 0h8v8h-8zm-24 8h8v8h-8zm16 0h8v8h-8zm16 0h8v8h-8zm-24 8h8v8h-8zm16 0h8v8h-8zm-8 8h8v8h-8zm16 0h8v8h-8zM64 64h8v8h-8zm16 0h8v8h-8zm32 0h8v8h-8zm16 0h8v8h-8zm-56 8h8v8h-8zm24 0h8v8h-8zm24 0h8v8h-8zm-40 8h8v8h-8zm16 0h8v8h-8zm16 0h8v8h-8zm24 0h8v8h-8zm-48 8h8v8h-8zm16 0h8v8h-8zm24 0h8v8h-8zm-40 8h8v8h-8zm16 0h8v8h-8zm32 0h8v8h-8zm-40 16h8v8h-8zm16 0h8v8h-8zm24 0h8v8h-8zm-48 8h8v8h-8zm24 0h8v8h-8zm16 0h8v8h-8zm-32 8h8v8h-8zm24 0h8v8h-8zm16 0h8v8h-8zm-40 8h8v8h-8zm16 0h8v8h-8z"/>
+  </g>
+  <rect x="49" y="67" width="62" height="26" rx="7" fill="#fff"/>
+  <text x="80" y="84" fill="#1763d4" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">DEMO</text>
+</svg>

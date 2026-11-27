@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Ilustrasi pesanan obat siap diantar">
+  <ellipse cx="160" cy="190" rx="112" ry="13" fill="#bed2ea" opacity=".55"/>
+  <path d="M69 92l91-47 91 47-91 49z" fill="#ffd278"/>
+  <path d="M69 92v65l91 48v-64z" fill="#f2ae4b"/>
+  <path d="M251 92v65l-91 48v-64z" fill="#e99636"/>
+  <path d="M112 70l91 48" stroke="#fff0d3" stroke-width="9"/>
+  <path d="M140 112h40v19h-40z" rx="5" fill="#fff"/>
+  <path d="M147 121h26" stroke="#1e6fe8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="92" cy="57" r="17" fill="#c2e9ff"/><path d="M92 48v18m-9-9h18" stroke="#1e6fe8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M226 54h24m-12-12v24" stroke="#7ed6c4" stroke-width="6" stroke-linecap="round"/>
+</svg>

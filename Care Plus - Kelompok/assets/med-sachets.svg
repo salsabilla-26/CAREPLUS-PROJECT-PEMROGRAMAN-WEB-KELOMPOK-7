@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Ilustrasi sachet oralit">
+  <ellipse cx="160" cy="190" rx="93" ry="12" fill="#c6d6e8" opacity=".58"/>
+  <g transform="translate(91 33) rotate(-7 54 74)">
+    <path d="M17 8h90l8 13-8 124H17L9 21z" fill="#fff" stroke="#d5e4f5" stroke-width="3"/>
+    <path d="M17 8h90l8 22H9z" fill="#39a4e7"/>
+    <rect x="30" y="48" width="63" height="9" rx="4" fill="#d9e5f2"/>
+    <rect x="30" y="67" width="54" height="7" rx="3" fill="#b8cee4"/>
+    <rect x="30" y="81" width="63" height="7" rx="3" fill="#b8cee4"/>
+    <path d="M44 111h42" stroke="#39a4e7" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(185 53) rotate(8 45 63)">
+    <path d="M14 8h73l7 12-7 105H14L7 20z" fill="#fff" stroke="#d5e4f5" stroke-width="3"/>
+    <path d="M14 8h73l7 20H7z" fill="#64c7b2"/>
+    <rect x="25" y="47" width="50" height="7" rx="3" fill="#d9e5f2"/>
+    <rect x="25" y="62" width="42" height="7" rx="3" fill="#b8cee4"/>
+    <circle cx="50" cy="91" r="13" fill="#a9e3d8"/>
+  </g>
+</svg>

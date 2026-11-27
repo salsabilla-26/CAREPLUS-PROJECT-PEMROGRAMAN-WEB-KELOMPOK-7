@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-label="Ilustrasi dokter wanita">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e5f7f5"/><stop offset="1" stop-color="#b9e8e2"/></linearGradient>
+    <linearGradient id="coat" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e8f4ff"/></linearGradient>
+  </defs>
+  <rect width="320" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="258" cy="70" r="35" fill="#fff" opacity=".45"/>
+  <path d="M54 360c9-82 44-124 106-124s97 42 106 124" fill="#147a84"/>
+  <path d="M112 250l48 48 48-48 38 25-18 85H94l-18-85z" fill="url(#coat)"/>
+  <path d="M144 270h32l-16 42z" fill="#75c8bd"/>
+  <path d="M135 174h50v81c0 20-50 20-50 0z" fill="#d18d6a"/>
+  <ellipse cx="160" cy="137" rx="59" ry="75" fill="#e1a47e"/>
+  <path d="M100 141c-12-74 13-111 62-111 48 0 72 35 58 111l-17 42-9-65c-24-1-52-12-72-31-1 31-6 55-13 75z" fill="#342a3e"/>
+  <path d="M104 137c-5 25-1 47 12 63m88-63c5 25 1 47-12 63" fill="none" stroke="#bf795d" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="139" cy="143" r="4" fill="#263448"/><circle cx="181" cy="143" r="4" fill="#263448"/>
+  <path d="M146 176c9 7 19 7 28 0" fill="none" stroke="#a55e52" stroke-width="4" stroke-linecap="round"/>
+  <path d="M110 245l33 27-16 20-34-33m117-14-33 27 16 20 34-33" fill="#fff" stroke="#d7e8f5" stroke-width="4"/>
+  <circle cx="207" cy="286" r="17" fill="#fff" stroke="#c6d9e8" stroke-width="4"/>
+  <path d="M201 286h12m-6-6v12" stroke="#168b91" stroke-width="3" stroke-linecap="round"/>
+</svg>

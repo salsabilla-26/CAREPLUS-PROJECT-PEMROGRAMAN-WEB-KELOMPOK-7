@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-label="Ilustrasi kemasan kapsul">
+  <ellipse cx="160" cy="190" rx="95" ry="12" fill="#c6d6e8" opacity=".58"/>
+  <path d="M77 40h129l30 22v116H77z" fill="#fff" stroke="#d5e4f5" stroke-width="3"/>
+  <path d="M206 40l30 22h-30z" fill="#dbe8f6"/>
+  <path d="M78 76h158v33H78z" fill="#7758c8"/>
+  <rect x="95" y="124" width="82" height="7" rx="3" fill="#b8c9dd"/>
+  <rect x="95" y="139" width="105" height="6" rx="3" fill="#d2dfed"/>
+  <rect x="95" y="152" width="78" height="6" rx="3" fill="#d2dfed"/>
+  <g transform="translate(187 143) rotate(-32)"><rect width="50" height="22" rx="11" fill="#ed6b83"/><path d="M25 0v22" stroke="#fff" stroke-width="2"/><path d="M25 0h14a11 11 0 010 22H25z" fill="#ffd46a"/></g>
+</svg>
